@@ -131,7 +131,47 @@ def translate_all(language):
         print(f"  {word.title():<16}={values[language]}")
 
 
+from translator_helpers import (
+    display_words,
+    select_language,
+    translate_all,
+    translate_word,
+    welcome_message,
+)
 
+
+def main_menu(language):
+    actions = {
+        "1": lambda: translate_word(language),
+        "2": display_words,
+        "3": lambda: translate_all(language),
+    }
+    while True:
+        print(f"\nMain menu · {language}")
+        print("  1. Translate a word or phrase")
+        print("  2. View available English entries")
+        print("  3. View all translations")
+        print("  4. Change language")
+        print("  5. Exit")
+        choice = input("\nChoose an option: ").strip()
+        if choice in actions:
+            actions[choice]()
+        elif choice == "4":
+            language = select_language()
+        elif choice == "5":
+            print("\n__Translator system ended__")
+            break
+        else:
+            print("Please choose an option from 1 to 5.")
+
+
+def main():
+    welcome_message()
+    main_menu(select_language())
+
+
+if __name__ == "__main__":
+    main()
 
 
 
