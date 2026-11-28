@@ -82,3 +82,56 @@ translations = {
 }
 
 LANGUAGES = ("Igbo", "Hausa", "Edo", "Igala", "Tiv")
+
+
+
+
+from translations import LANGUAGES, translations
+
+
+def welcome_message():
+    print("\nLANGUAGE TRANSLATOR")
+    print("Translate common English words to Nigerian languages.")
+    print(f"Languages: {', '.join(LANGUAGES)}")
+    print(f"Available entries: {len(translations)}")
+
+
+def select_language():
+    while True:
+        print("\nChoose a language")
+
+        for number, language in enumerate(LANGUAGES, start=1):
+            print(f"  {number}) {language}")
+        choice = input("\nLanguage number: ").strip()
+
+        if choice in {str(n) for n in range(1, len(LANGUAGES) + 1)}:
+            selected = LANGUAGES[int(choice) - 1]
+            print(f"Selected: {selected}")
+            return selected
+        print("Please enter a number from 1 to 5.")
+
+
+def display_words():
+    print("\nAvailable English words and phrases")
+    for number, word in enumerate(translations, start=1):
+        print(f"  {number:>2}. {word.title()}")
+
+
+def translate_word(language):
+    word = input("\nEnglish word or phrase: ").strip().lower()
+    if word not in translations:
+        print("Not found. Choose an entry from the available list.")
+        return
+    print(f"\n{word.title()}  →  {translations[word][language]} ({language})")
+
+
+def translate_all(language):
+    print(f"\nAll translations in {language}")
+    for word, values in translations.items():
+        print(f"  {word.title():<16}={values[language]}")
+
+
+
+
+
+
