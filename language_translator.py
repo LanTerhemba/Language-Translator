@@ -82,11 +82,3 @@ translations = {
 }
 
 LANGUAGES = ("Igbo", "Hausa", "Edo", "Igala", "Tiv")
-
-def main():
-    welcome_message()
-    main_menu(select_language())
-
-
-if __name__ == "__main__":
-    main()
