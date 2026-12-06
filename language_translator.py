@@ -82,3 +82,39 @@ translations = {
 }
 
 languages = ['Igbo', 'Hausa', 'Edo', 'Igala', 'Tiv']
+
+def get_translation(word, language):
+    word = word.strip().lower()
+
+    if not word:
+        return 'Enter a word.'
+
+    if not language:
+        return 'Pick a language.'
+
+    for english_word, language_data in translations.items():
+        if word == english_word:
+            translation = language_data[language]
+            return f'{language}: {translation}'
+
+    return 'Word not available'
+
+import tkinter as tobi
+from tkinter import ttk
+
+
+def translate_word():
+    word = word_entry.get()
+    language = language_box.get()
+    result_label.config(text=get_translation(word, language))
+
+
+window = tobi.Tk()
+window.title('Nigerian language translator')
+window.geometry('500x250')
+
+language_label = tobi.Label(
+    window,
+    text='Select Language: '
+)
+language_label.pack()
