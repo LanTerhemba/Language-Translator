@@ -118,3 +118,36 @@ language_label = tobi.Label(
     text='Select Language: '
 )
 language_label.pack()
+
+language_box = ttk.Combobox(
+    window,
+    values=languages,
+    state="readonly"
+)
+language_box.pack()
+
+word_label = tobi.Label(
+    window,
+    text="Enter English Word: "
+)
+word_label.pack()
+
+word_entry = tobi.Entry(
+    window,
+    width=35
+)
+word_entry.pack()
+
+translate_button = tobi.Button(
+    window,
+    text='Translate word',
+    command=translate_word
+)
+translate_button.pack()
+
+result_label = tobi.Label(
+    window,
+)
+result_label.pack()
+
+window.mainloop()
