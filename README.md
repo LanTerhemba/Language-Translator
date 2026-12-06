@@ -1,97 +1,43 @@
-# 🗣️ Nigerian Language Translator
+# Nigerian Language Translator
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-![GUI](https://img.shields.io/badge/GUI-Tkinter-green)
-![Status](https://img.shields.io/badge/Status-Learning%20Project-orange)
+A Python program with a simple graphical interface (Tkinter) that translates common English words and phrases into Igbo, Hausa, Edo, Igala, and Tiv.
 
-A simple desktop app that translates common **English words** into **Nigerian languages**. Pick a language, type a word, click a button, and done! 🎉
+## Features
 
----
+* Choose a language from the dropdown menu.
+* Type an English word or phrase.
+* Click the translate button to see the translation.
+* Shows a clear message if the word is empty, no language is selected, or the word is not available.
 
-## 📖 Table of Contents
-- [Features](#-features)
-- [Languages](#-languages)
-- [Project Structure](#-project-structure)
-- [How to Run](#-how-to-run)
-- [How to Use](#-how-to-use)
-- [Example](#-example)
-- [Team](#-team)
-- [Future Ideas](#-future-ideas)
+## Languages
 
----
+* Igbo
+* Hausa
+* Edo
+* Igala
+* Tiv
 
-## ✨ Features
-- Translate English words into 5 Nigerian languages
-- Easy dropdown to pick a language
-- Friendly messages when something is missing (empty word, no language, word not found)
-- Code split into 3 parts so a team can work on it together
+## How to use
 
-## 🌍 Languages
-| Language | Example (hello) |
-|----------|-----------------|
-| Igbo     | Ndewo           |
-| Hausa    | Sannu           |
-| Edo      | Koyo            |
-| Igala    | Agba            |
-| Tiv      | M sugh u        |
+* Run the program with `python translator.py`.
+* Select a language from the dropdown menu.
+* Type an English word or phrase in the text box.
+* Click **Translate word** to see the translation below the button.
+* Close the window to exit the program.
 
-## 📁 Project Structure
-```
-nigerian-translator/
-│
-├── data.py     # Part 1: words and translations
-├── logic.py    # Part 2: looks up the translation
-├── main.py     # Part 3: the window (run this file)
-└── README.md   # You are here 👋
-```
+## Group Members and Contributions
 
-## 🚀 How to Run
-1. Make sure **Python 3** is installed. Tkinter comes with it.
-2. Clone this repo:
-   ```bash
-   git clone https://github.com/your-username/nigerian-translator.git
-   ```
-3. Go into the folder:
-   ```bash
-   cd nigerian-translator
-   ```
-4. Start the app:
-   ```bash
-   python main.py
-   ```
+* **Lan Terhemba Nathaniel** (Group leader)
+  Department: Computer Science
+  Matric Number: BHU/26/04/05/0079
+  Contribution: Created Part 1, the translation dictionary containing the English words and phrases with their translations in the five Nigerian languages, and the list of available languages.
 
-## 🖱️ How to Use
-1. Choose a language from the dropdown
-2. Type an English word (for example `water`)
-3. Click **Translate word**
-4. See the translation appear below the button
+* **Iyahen Jason Izeigbe**
+  Department: Computer Science
+  Matric Number: BHU/26/04/05/0070
+  Contribution: Created Part 2, the translator function that checks the user's input, looks up the word in the dictionary for the selected language, and returns the result or an error message.
 
-## 💡 Example
-```
-Select Language: Hausa
-Enter English Word: water
-
-Result: Hausa: Ruwa
-```
-
-## 👥 Team
-| Part | File | Person |
-|------|------|--------|
-| 1 | `data.py` | Your name here |
-| 2 | `logic.py` | Your name here |
-| 3 | `main.py` | Your name here |
-
-## 🔮 Future Ideas
-- [ ] Add Yoruba
-- [ ] Add more words
-- [ ] Make the lookup shorter using direct dictionary access
-- [ ] Add a "Clear" button
-- [ ] Add pronunciation notes
-
-## 📝 Notes
-> Some translations include extra explanations in brackets, like `(I love you)`.
-> If you spot a mistake in any translation, please open an issue or fix it in `data.py`. 🙏
-
----
-
-Made with ❤️ and a lot of learning.
+* **Ameh Anibe Goodluck Micheal**
+  Department: Computer Science
+  Matric Number: BHU/26/04/13/0087
+  Contribution: Created Part 3, the Tkinter window with the language dropdown, word entry, translate button and result display, and the program entry point that starts the application.
