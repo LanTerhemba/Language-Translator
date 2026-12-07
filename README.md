@@ -41,3 +41,9 @@ A Python program with a simple graphical interface (Tkinter) that translates com
   Department: Computer Science
   Matric Number: BHU/26/04/13/0087
   Contribution: Created Part 3, the Tkinter window with the language dropdown, word entry, translate button and result display, and the program entry point that starts the application.
+
+
+## SCREENSHOTS:
+<img width="3840" height="2160" alt="Screenshot 2026-12-07 013715" src="https://github.com/user-attachments/assets/d67169bb-92c1-426e-8192-e393bd1a70d7" />
+<img width="3840" height="2160" alt="Screenshot 2026-12-07 013703" src="https://github.com/user-attachments/assets/825ebb5b-b5a6-4227-93a2-aa0d56d68ea4" />
+<img width="3840" height="2160" alt="Screenshot 2026-12-07 013636" src="https://github.com/user-attachments/assets/6dcfd482-4494-41b7-820f-8a6d8350c755" />
